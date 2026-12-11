@@ -11,19 +11,7 @@ Solución integral basada en agentes de IA para **Aseguradora del Pacífico**, d
 
 ---
 
-## 2. Estructura de Entregables
-```text
-EFT_ISY0101/
-├── README.md                                          # Guía rápida de instalación y ejecución
-├── Informe_Tecnico_EFT_ISY0101_Aseguradora_Pacifico.pdf # Informe técnico académico
-├── EFT_ISY0101_Agente_Aseguradora_Pacifico.ipynb      # Notebook ejecutable (Colab / Jupyter)
-└── logs/
-    └── observability_traces.jsonl                     # Trazas anonimizadas de ejecución
-```
-
----
-
-## 3. Cómo Ejecutar el Código
+## 2. Cómo Ejecutar el Código
 
 ### Opción A: En Google Colab (Recomendada para la entrega)
 1. Abre [Google Colab](https://colab.research.google.com/) y selecciona **Archivo $\rightarrow$ Subir cuaderno**.
